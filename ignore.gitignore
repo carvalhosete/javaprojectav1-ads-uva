@@ -1,0 +1,13 @@
+*.class
+*.jar
+target/
+build/
+
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+
+/node_modules/
+/vendor/
